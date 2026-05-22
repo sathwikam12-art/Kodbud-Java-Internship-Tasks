@@ -1,4 +1,4 @@
-# Java Internship Tasks
+# Kodbud Java Internship Tasks
 
 This repository contains Java projects completed as part of my Java Programming Internship at Kodbud.
 
